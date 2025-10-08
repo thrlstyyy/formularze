@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wycieczka do Amsterdamu</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-image: url('tlo.jpg');
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+    }
+
+    form {
+        max-width: 600px;
+        margin: 40px auto;
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    label {
+        display: block;
+        margin-top: 15px;
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #555;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="number"],
+    input[type="range"] {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    input[type="range"] {
+        margin-top: auto;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"] {
+        margin-right: 8px;
+    }
+    
+    input[type="submit"],
+    input[type="reset"] {
+        width: 48%;
+        padding: 10px;
+        margin-top: 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+    input[type="submit"] {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    input[type="reset"] {
+        background-color: #f44336;
+        color: white;
+    }
+        input[type="submit"]:hover {
+        background-color: #45a049;
+    }
+
+    input[type="reset"]:hover {
+        background-color: #d73833;
+    }
+</style>
+
+</head>
+<body>
+    <form action="wyslij">
+            <h1>Wycieczka do Amsterdamu</h1>
+                <label for="imie">Imię:</label>
+                <input type="text" id="imie" name="imie" required><br>
+                <label for="Nazwisko">Nazwisko:</label>
+                <input type="text" id="Nazwisko" name="Nazwisko" required><br>
+                <label for="Email">Email:</label>
+                <input type="email" id="Email" name="Email" required><br>
+                <label for="tel">Nr tel:</label>
+                <input type="tel" id="tel" name="tel"><br>
+                <label for="date">Data ur.:</label>
+                <input type="date" id="date" name="date"><br>
+                <label for="kraj">Kraj:</label>
+            <select id="kraj" name="kraj">
+                <option value="Polska">Polska</option>
+                <option value="Bialoruś">Białoruś</option>
+                <option value="Niemcy">Niemcy</option>
+                <option value="Francja">Francja</option>
+            </select><br>
+
+            <label for="wiadomosc">Wiadomość:</label><br>
+            <textarea name="wiadomosc" id="wiadomosc" cols="30" rows="5" placeholder="Wiadomość"></textarea><br>
+            <label>Płeć:</label><br>
+            <input type="radio" id="mezczyzna" name="plec" value="mezczyzna">
+                <label for="mezczyzna">Mężczyzna</label><br>
+            <input type="radio" id="kobieta" name="plec" value="kobieta">
+                <label for="kobieta">Kobieta</label><br>
+            <input type="radio" id="niewiem" name="plec" value="niewiem">
+                <label for="niewiem">Nie wiem</label><br>
+                <label for="ilosc_osob">Ilość osób (1-5):</label>
+            <input type="range" id="ilosc_osob" name="ilosc_osob" min="1" max="5"><br>
+                <label for="ilosc_dni">Ilość dni (1-31):</label>
+            <input type="number" id="ilosc_dni" name="ilosc_dni" min="1" max="31"><br>
+                <label for="atrakcje">Wybierz atrakcje</label><br>
+            <input type="checkbox" id="atrakcje" name="atrakcje"><br>
+                <label for="atrakcje">Rejs po kanałach</label><br>
+            <input type="checkbox" id="atrakcje" name="atrakcje"><br>
+                <label for="atrakcje">Muzeum Van Gogha</label><br>
+            <input type="checkbox" id="atrakcje" name="atrakcje"><br>
+                <label for="atrakcje">Dom Anny Frank</label><br>
+            <label for="zgoda">Wyrażam zgodę na przetwarzanie moich danych osobowych</label><br><br>   
+            <input type="radio" id="zgoda" name="zgoda" required><br>
+            <input type="submit" value="Wyślij">
+            <input type="reset" value="Resetuj">
+    </form>
+</body>
+</html>
